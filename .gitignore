@@ -1,0 +1,29 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IDEs ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated
+
+### Local Secrets / Environment Config ###
+**/application-local.properties
+application-local.properties
+.env
+.env.*
+
+### Uploaded Media ###
+uploads/
+
+### Local Course Handouts ###
+*.pdf
